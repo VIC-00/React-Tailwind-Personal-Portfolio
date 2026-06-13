@@ -5,7 +5,7 @@ const experiences = [
         institution: "Self-Employed",
         description:
             "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-        technologies: ["Django", "React", "Tailwinds", "Java", "Python"],
+        technologies: ["Django", "React", "Tailwind CSS", "Java", "Python"],
         current: true,
     },
     {
@@ -13,7 +13,7 @@ const experiences = [
         role: "Student",
         institution: "Institute of professional Software Engineers",
         description:
-            "Undertook a cyber-security bootcamp to gain knowledge on securing sytems, pentesting, network security and cloud secuity.",
+            "Undertook a cyber-security bootcamp to gain knowledge on securing systems, pentesting, network security and cloud security.",
         technologies: ["Python", "Wireshark", "Nmap", "AWS", "Azure",],
         current: false,
     },
@@ -23,7 +23,7 @@ const experiences = [
         institution: " Mount Kenya University",
         description:
             "Currently pursuing a Bachelor's in Computer Science",
-        technologies: ["HTML", "CSS", "Java", "Js", "MySQl"],
+        technologies: ["HTML", "CSS", "Java", "JS", "MySQL"],
         current: true,
     },
     {
@@ -49,7 +49,7 @@ export const Experience = () => {
             <div
                 className="absolute top-1/2 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2" />
 
-            <div className="container mx-auto px-6 relative-z-10">
+            <div className="container mx-auto px-6 relative z-10">
 
                 {/* Section Header */}
 

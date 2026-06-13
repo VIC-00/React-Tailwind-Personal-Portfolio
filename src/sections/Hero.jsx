@@ -10,14 +10,14 @@ const skills = [
    "Python",
    "Django",
    "Flask",
-   "Maria DB",
-   "SQl",
-   "HTMl",
+   "MariaDB",
+   "SQL",
+   "HTML",
    "CSS",
    "JS",
    "Figma",
    "Git",
-   "Github Actions",
+   "GitHub Actions",
    "AWS",
    "Netlify",
 ];
@@ -81,15 +81,17 @@ export const Hero = () => {
                      </h1>
 
                      <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                        Hi, I'm Vic - a software engineer specializing in React and Ts. I build scalabe, performant web applications that users love.
+                        Hi, I'm Vic - a software engineer specializing in React and TS. I build scalable, performant web applications that users love.
                      </p>
                   </div>
 
                   {/* CTA SECTION */}
                   <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300 ">
-                     <Button size="lg"> Contact Me
-                        <ArrowRight className="w-5 h-5" />
-                     </Button>
+                     <a href="#contact">
+                        <Button size="lg"> Contact Me
+                           <ArrowRight className="w-5 h-5" />
+                        </Button>
+                     </a>
 
                      <AnimatedBorderButton>
                         <Download className="w-5 h-5" />
@@ -117,7 +119,7 @@ export const Hero = () => {
                </div>
 
                {/* Rigth Column - Profile Image */}
-               <div className=" relatice animate-fade-in animation-delay-300">
+               <div className=" relative animate-fade-in animation-delay-300">
 
                   {/* Profile Image */}
                   <div className="relative max-w-md mx-auto">

@@ -7,7 +7,7 @@ const projects = [
     {
         title: "Rental House Management System",
         description:
-            "A web based rental management built for landlords, tenants and maintenance staff to streeamline and simplify workflows involved in kenyan rental properties",
+            "A web based rental management built for landlords, tenants and maintenance staff to streamline and simplify workflows involved in kenyan rental properties",
         image: "/projects/project1.png ",
         tags: ["Django", "HTML", "CSS", "JS", "SQLite"],
         link: "#",
@@ -17,7 +17,7 @@ const projects = [
     {
         title: "Phishing Email Detection Tool",
         description:
-            "A web based machine learning based tool that analayzes emails based on natural language proceesing to analyze context of content and flags it as either legitimate of phishing",
+            "A web based machine learning based tool that analyzes emails based on natural language processing to analyze context of content and flags it as either legitimate or phishing",
         image: "/projects/project2.png ",
         tags: ["Flask", "HTML", "CSS", "JS", "SQLite", "PyTorch", "Python"],
         link: "#",
