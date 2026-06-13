@@ -82,13 +82,13 @@ export const Contact = () => {
             setFormData({ name: "", email: "", message: "" });
         }
 
-        catch (err) {
+        catch (error) {
 
             console.error("EmailJS error:", error);
             setSubmitStatus({
                 type: "error",
                 message:
-                    error.text || "Failed to senf Message. Please try again later.",
+                    error.text || "Failed to send Message. Please try again later.",
             });
 
         }
